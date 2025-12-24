@@ -1,0 +1,9 @@
+s1="Hello"
+s2="World"
+print(id(s1))
+print(id(s2))
+print(id(s1[2]))
+print(id(s2[1]))
+print(id(s1[4]))
+print(id(s1[2]))
+print(id(s1[3]))
